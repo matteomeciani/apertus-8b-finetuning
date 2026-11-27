@@ -1,0 +1,21 @@
+# Local experiment inputs and outputs
+.portfolio-archive/
+json_datasets/
+outputs/
+slurm-*.out
+slurm-*.err
+huggingface_cache/
+triton_cache/
+torch_extensions/
+.deepspeed_env/
+
+# Local environments and tooling
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store

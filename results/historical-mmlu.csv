@@ -1,0 +1,7 @@
+subject,base_accuracy_pct,best_single_checkpoint_accuracy_pct,best_per_subject_across_checkpoints_pct
+clinical_knowledge,66,70,71
+professional_medicine,65,73,75
+anatomy,58,62,64
+medical_genetics,64,74,74
+college_medicine,60,62,67
+college_biology,72,78,78
